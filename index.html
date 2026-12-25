@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Rating</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <h1>&#9749; Coffee Rating</h1>
+    <p>Vote for your favourite brew</p>
+  </header>
+  <main class="container">
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="status" class="status">Loading coffees...</div>
+    <div id="grid" class="grid"></div>
+    <button id="retry" class="retry" hidden>Retry</button>
+  </main>
+  <footer class="footer">Votes are saved permanently.</footer>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
